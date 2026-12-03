@@ -2,7 +2,7 @@
 
 The drone localises itself with IMU + barometer + 360° LiDAR (no GPS, no simulator position), explores the IIIT Sri City campus model on its own, and builds 3D maps. This folder also holds the offline tools: map cleaning, multi-flight merging, self-labelled obstacle data, federated learning, and the Jetson Nano benchmark.
 
-This is the version installed on the simulation laptop (as of 30 Nov 2026). **All flight results are from simulation.** The only hardware results are the Jetson Nano timings.
+This is the version installed on the simulation laptop (as of 30 Nov 2026; checked file by file against the laptop on 3 Dec). `jetson_bench.py` is the newer copy from the Jetson kit that produced the Nano timings. **All flight results are from simulation.** The only hardware results are the Jetson Nano timings.
 
 ## Files
 
@@ -19,7 +19,7 @@ This is the version installed on the simulation laptop (as of 30 Nov 2026). **Al
 | `fl_yolo.py` | Federated YOLO across simulated clients (FedAvg vs weighted). |
 | `uav_fl.py` | Drone-tour federated learning with synthetic IoT hazard data and a simple radio model. |
 | `jetson_bench.py`, `run_jetson.sh` | Times every part on the Jetson Nano. |
-| `airsim_settings.example.json` | Example AirSim `settings.json` (360° 16-channel LiDAR, 256×256 camera, IMU, barometer). Check it against your own file before replacing it. |
+| `airsim_settings.example.json` | Copy of the simulation laptop's AirSim `settings.json` (360° 16-channel LiDAR ±20°, 100 m; 256×256 RGB + depth camera; IMU; barometer). |
 
 All scripts import each other from this folder, so run them from here.
 
