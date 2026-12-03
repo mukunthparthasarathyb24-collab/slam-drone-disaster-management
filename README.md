@@ -11,6 +11,13 @@ Additional project at IIIT Sri City: *Adaptive Mobile IoT Networks Using UAV-Ass
 
 Work in progress. All results so far are from simulation.
 
+## Code
+
+| Folder | What's in it |
+| --- | --- |
+| [`slam/`](slam/) | GPS-free LiDAR-inertial SLAM, autonomous exploration, 3D maps, multi-flight merging, self-labelled obstacle data, federated learning and the Jetson Nano benchmark |
+| [`Custom-Environment.md`](Custom-Environment.md) | Where to get the Unreal campus environment |
+
 ## Adding your code
 
 - Put your code in a folder named after your part (for example `mapping/`, `perception/`, `control/`, `jetson/`).
