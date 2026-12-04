@@ -16,6 +16,7 @@ Work in progress. All results so far are from simulation.
 | Folder | What's in it |
 | --- | --- |
 | [`slam/`](slam/) | GPS-free LiDAR-inertial SLAM, autonomous exploration, 3D maps, multi-flight merging, self-labelled obstacle data, federated learning and the Jetson Nano benchmark |
+| [`reinforcement-learning/`](reinforcement-learning/) | RL navigation to a goal (RecurrentPPO / TRPO) using U-Net camera segmentation + LiDAR; U-Net training and AirSim data collection |
 | [`Custom-Environment.md`](Custom-Environment.md) | Where to get the Unreal campus environment |
 
 ## Adding your code
