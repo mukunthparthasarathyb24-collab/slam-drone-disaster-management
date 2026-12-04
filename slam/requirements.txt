@@ -1,0 +1,11 @@
+# SLAM, exploration, maps, merging, FL simulation (also enough for the Jetson CPU benchmark)
+numpy
+scipy
+opencv-python
+matplotlib
+# AirSim flights only (Windows host running the simulator, scripts run from WSL)
+airsim
+msgpack-rpc-python
+# Perception only: self-labelled YOLO and federated YOLO (GPU machine)
+ultralytics
+torch

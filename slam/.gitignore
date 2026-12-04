@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# flight outputs and data stay off GitHub (put them on Drive)
+runs/
+fl_runs/
+datasets/
+bench_*/
+*.npz
+*.npy
+*.ply
+*.pt
+*.engine
+*.onnx
+*.mp4
+link_log.csv

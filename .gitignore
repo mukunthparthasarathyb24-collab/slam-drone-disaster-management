@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+
+# big data stays on Drive, not GitHub
+reinforcement-learning/UNET-MODEL/data/
+reinforcement-learning/UNET-MODEL/data_val/
+reinforcement-learning/models/**/*_steps.zip
